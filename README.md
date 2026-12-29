@@ -1,4 +1,4 @@
-# 🃏 Did Yu-Gi-Oh! Cards Get Stronger? | As cartas de Yu-Gi-Oh! ficaram mais fortes?
+# 🃏 Stronger or Just More Complex? 26 Years of Yu-Gi-Oh! Cards | Mais fortes ou só mais complexas? 26 anos de cartas de Yu-Gi-Oh!
 
 [English](#english) | [Português](#português)
 
