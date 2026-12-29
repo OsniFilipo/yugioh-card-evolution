@@ -184,4 +184,4 @@ Fan project, not affiliated with Konami. | Projeto de fã, sem ligação com a K
 
 ## 📫 Contact | Contato
 
-Osni Filipo | [LinkedIn](https://www.linkedin.com/in/osni-filipo-66a62a1a2) | [GitHub](https://github.com/OsniFilipo)
+Osni Filipo | [LinkedIn](https://www.linkedin.com/in/osni-filipo/) | [GitHub](https://github.com/OsniFilipo)
